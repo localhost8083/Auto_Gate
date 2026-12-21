@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T04:57:37Z",
+  "generated_at": "2026-12-21T12:59:08Z",
   "country_code": "GE",
   "count": 1,
   "servers": [
@@ -13,14 +13,14 @@
       "country": "Georgia",
       "country_code": "GE",
       "tcp_latency_ms": null,
-      "tunnel_latency_ms": 763,
-      "throughput_kbps": 4931,
+      "tunnel_latency_ms": 692,
+      "throughput_kbps": 4413,
       "sessions": 31,
       "egress_ip": "212.58.120.58",
       "egress_verified": true,
-      "reliability": 0.8,
-      "score": 0.6797,
-      "last_validated": "2026-12-21T04:57:37Z",
+      "reliability": 0.8333,
+      "score": 0.6881,
+      "last_validated": "2026-12-21T12:59:08Z",
       "config": {
         "cipher": "AES-128-CBC",
         "auth": "SHA1",
