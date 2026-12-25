@@ -1,16 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T02:29:05Z",
-  "total_verified": 31,
+  "generated_at": "2026-12-25T10:10:59Z",
+  "total_verified": 50,
   "countries": [
-    "GB",
+    "BY",
     "JP",
     "KR",
-    "RO",
-    "RU",
+    "PA",
     "TH",
-    "US"
+    "VN"
   ],
-  "country_count": 7,
+  "country_count": 6,
   "best_count": 20
 }
